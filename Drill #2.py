@@ -61,7 +61,6 @@ def move_circle():
         delay(0.01)
     return
 
-
 while True:
     move_square()
     move_circle()
